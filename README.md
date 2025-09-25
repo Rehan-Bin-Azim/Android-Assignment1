@@ -49,7 +49,7 @@ To run and test this project locally, follow these steps:
 
 ## 🖼 App Screenshot
 
-*(screenshot.png)*
+![Screenshot of My Profile App](screenshot.png)
 
 ---
 
