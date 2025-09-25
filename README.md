@@ -34,7 +34,7 @@ To run and test this project locally, follow these steps:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [YOUR_REPO_URL_HERE]
+    git clone [https://github.com/Rehan-Bin-Azim/Android-Assignment1.git]
     ```
 2.  **Open in Android Studio:**
     * Open Android Studio.
@@ -49,7 +49,7 @@ To run and test this project locally, follow these steps:
 
 ## 🖼 App Screenshot
 
-*(Once the app is running, take a screenshot of the main screen and save it in your project's root folder, perhaps named `screenshot.png`. Then, uncomment and update the line below to show it in the README.)*
+*(screenshot.png)*
 
 ---
 
